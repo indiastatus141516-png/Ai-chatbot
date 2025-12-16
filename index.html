@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="a--2.gif" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Advanced Virtual Assistant</title>
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1><i class="fa-solid fa-robot"></i> Advanced Virtual Assistant</h1>
+            <div class="user-info">
+                <span id="userName">Welcome, sir</span>
+                <button id="settingsBtn"><i class="fa-solid fa-cog"></i></button>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <aside class="sidebar">
+                <div class="module" id="weatherModule">
+                    <h3><i class="fa-solid fa-cloud-sun"></i> Weather</h3>
+                    <div id="weatherContent">
+                        <p>Loading weather...</p>
+                    </div>
+                </div>
+
+                <div class="module" id="newsModule">
+                    <h3><i class="fa-solid fa-newspaper"></i> News</h3>
+                    <div id="newsContent">
+                        <p>Loading news...</p>
+                    </div>
+                </div>
+
+                <div class="module" id="currencyModule">
+                    <h3><i class="fa-solid fa-dollar-sign"></i> Currency Converter</h3>
+                    <div id="currencyContent">
+                        <input type="text" id="amountInput" placeholder="Amount">
+                        <select id="fromCurrency">
+                            <option value="USD">USD</option>
+                            <option value="EUR">EUR</option>
+                            <option value="INR">INR</option>
+                            <option value="GBP">GBP</option>
+                        </select>
+                        <select id="toCurrency">
+                            <option value="INR">INR</option>
+                            <option value="USD">USD</option>
+                            <option value="EUR">EUR</option>
+                            <option value="GBP">GBP</option>
+                        </select>
+                        <button id="convertBtn">Convert</button>
+                        <div id="convertResult"></div>
+                    </div>
+                </div>
+
+                <div class="module" id="calculatorModule">
+                    <h3><i class="fa-solid fa-calculator"></i> Calculator</h3>
+                    <div id="calculatorContent">
+                        <input type="text" id="calcInput" placeholder="Enter expression">
+                        <button id="calcBtn">Calculate</button>
+                        <div id="calcResult"></div>
+                    </div>
+                </div>
+
+                <div class="module" id="calendarModule">
+                    <h3><i class="fa-solid fa-calendar"></i> Calendar</h3>
+                    <div id="calendarContent">
+                        <div id="currentDate"></div>
+                        <div id="calendarDisplay"></div>
+                    </div>
+                </div>
+
+                <div class="module" id="reminderModule">
+                    <h3><i class="fa-solid fa-bell"></i> Reminders</h3>
+                    <div id="reminderContent">
+                        <input type="text" id="reminderInput" placeholder="Add reminder">
+                        <button id="addReminderBtn">Add</button>
+                        <ul id="reminderList"></ul>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="chat-area">
+                <div class="voice-section">
+                    <img src="a--2.gif" alt="AI Assistant">
+                    <div class="box">
+                        <button id="voiceBtn"><i class="fa-solid fa-microphone-lines"></i></button>
+                    </div>
+                </div>
+
+                <div class="chat-container">
+                    <div id="chatMessages" class="chat-messages"></div>
+                    <div class="chat-input">
+                        <input type="text" id="textInput" placeholder="Type your message...">
+                        <button id="sendBtn"><i class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
